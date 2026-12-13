@@ -95,7 +95,7 @@
   },
   "homepage": "https://docs.dragble.com",
   "dependencies": {
-    "dragble-types": "^1.0.10"
+    "dragble-types": "^1.0.12"
   },
   "peerDependencies": {
     "@angular/common": ">=17.0.0",
